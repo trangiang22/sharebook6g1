@@ -3,7 +3,273 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SHARE BOOK | Kết nối & chia sẻ sách</title>
-<link rel="stylesheet" href="style.css">
+<!-- <link rel="stylesheet" href="style.css"> -->
+ <style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{
+  --ink:#263B50;
+  --green:#3976AD;
+  --sage:#DCEEFF;
+  --cream:#F0F7FF;
+  --orange:#78AEE3;
+  --line:#DDE8F2;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 6.5%;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:10}.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.06em}.brand small{display:block;font-size:10px;letter-spacing:.02em;color:#77847d;margin-top:3px;font-weight:500}.brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:var(--green);color:white;font-family:'Playfair Display';font-size:22px}.topbar nav{display:flex;gap:30px;font-size:14px;color:#5d6a63}.topbar nav a:hover,.text-link:hover{color:var(--orange)}button{font-family:inherit;cursor:pointer}.btn{display:inline-flex;align-items:center;gap:12px;padding:13px 19px;border-radius:8px;font-weight:600;font-size:14px;border:0}.btn-primary{background:var(--green);color:white}.btn-primary:hover{background:#19392e}.btn-outline{border:1px solid var(--line);background:white;color:var(--green)}.btn-outline span{background:var(--sage);border-radius:99px;padding:2px 8px}.btn-light{background:white;color:var(--green);border:1px solid #e4e8e1}.hero{margin:0;padding:70px 7% 58px;background:var(--cream);display:grid;grid-template-columns:1fr 1fr;min-height:440px;align-items:center;overflow:hidden}.eyebrow{font-size:11px;letter-spacing:.15em;color:#8b9a8d;font-weight:700;margin:0 0 16px}.hero h1{font:600 clamp(42px,5vw,66px)/1.12 'Playfair Display',serif;letter-spacing:-.02em;margin:0 0 20px}.hero h1 em{color:var(--orange);font-style:normal}.hero-copy>p:not(.eyebrow){max-width:470px;color:#64736b;line-height:1.7}.hero-actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.hero-art{height:320px;position:relative;max-width:500px;margin:auto;width:100%;border-radius:50% 48% 42% 52%;display:flex;align-items:center;justify-content:center}.sun{position:absolute;width:170px;height:170px;border-radius:50%;background:#f2d8a7;top:25px;right:60px}.book{position:absolute;bottom:45px;width:112px;height:210px;border-radius:5px 12px 12px 5px;box-shadow:8px 12px 22px #6e796a33;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;font:600 13px 'Playfair Display';letter-spacing:.1em}.book1{background:#c87550;left:22%;transform:rotate(-12deg);height:180px}.book2{background:#335b4a;left:42%;transform:rotate(6deg);height:230px;z-index:2}.book3{background:#c2a66f;left:62%;transform:rotate(13deg);height:190px}.plant{position:absolute;bottom:12px;left:8%;font-size:42px;color:#47725b}.stats{display:flex;justify-content:center;gap:10%;padding:28px 6%;border-bottom:1px solid var(--line)}.stats div{text-align:center;display:flex;flex-direction:column;gap:5px}.stats strong{font:600 28px 'Playfair Display';color:var(--green)}.stats span{font-size:12px;color:#76837b}.section{padding:70px 7%}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}.section h2,.share-section h2,.how h2{font:600 36px 'Playfair Display';margin:0 0 8px}.muted{color:#77847d;font-size:14px}.text-link{font-weight:600;color:var(--green);font-size:14px}.filters{display:flex;gap:12px;margin:25px 0 18px}.filters input,.filters select{padding:13px 15px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:14px 'DM Sans'}.filters input{flex:1}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.chip{padding:8px 14px;border:1px solid var(--line);border-radius:100px;background:white;color:#64736b;font-size:12px}.chip.active{background:var(--green);color:white;border-color:var(--green)}.book-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.book-card{border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.2s;background:white}.book-card:hover{transform:translateY(-4px);box-shadow:0 10px 28px #24342f12}.cover{height:170px;display:grid;place-items:center;text-align:center;padding:18px;color:white;position:relative;overflow:hidden}.cover:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #ffffff33;border-radius:50%;right:-80px;bottom:-100px}.cover .cover-title{font:600 22px 'Playfair Display';z-index:1;max-width:180px}.cover .cover-sub{font-size:10px;letter-spacing:.1em;margin-top:10px;z-index:1}.card-info{padding:15px}.card-info h3{font:600 18px 'Playfair Display';margin:0 0 5px}.author{font-size:12px;color:#78847c}.tag-row{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.tag{background:#eef3ed;color:#52675b;border-radius:5px;padding:5px 8px;font-size:10px}.card-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:13px}.owner{font-size:11px;color:#77847d}.details-btn{background:none;border:0;color:var(--green);font-weight:700;font-size:12px}.empty{padding:40px;text-align:center;color:#718078}.hidden{display:none!important}.share-section{background:#f5f7f2;padding:72px 7%;display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:start}.share-intro{padding-top:22px}.share-intro>p:not(.eyebrow){color:#708078;line-height:1.7;max-width:430px}.share-note{margin-top:35px;background:#e4ede3;padding:18px;border-radius:10px;color:#486452;max-width:420px;line-height:1.5;font-size:13px}.book-form{background:white;border:1px solid var(--line);padding:28px;border-radius:14px;box-shadow:0 8px 30px #30423808}.book-form label{display:block;font-size:12px;font-weight:600;margin-bottom:14px;color:#526159}.book-form input,.book-form select,.book-form textarea{width:100%;display:block;margin-top:7px;padding:12px;border:1px solid #dfe5dd;border-radius:7px;font:14px 'DM Sans';color:var(--ink);background:#fff}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{width:100%;justify-content:center}.form-hint{font-size:10px;color:#96a099;text-align:center;margin:12px 0 0;line-height:1.5}.form-hint.error{color:#b42318;font-weight:600}.how{padding:65px 7%}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.steps>div{border-top:2px solid var(--sage);padding-top:17px}.steps b{color:var(--orange);font-size:12px}.steps h3{font:600 19px 'Playfair Display';margin:10px 0}.steps p{font-size:13px;line-height:1.6;color:#75827b}footer{padding:30px 7%;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}footer p{font-size:12px;color:#7b8780}.footer-small{width:100%;margin:0}.modal{position:fixed;inset:0;background:#15251f99;display:grid;place-items:center;z-index:30;padding:20px}.modal-card{background:white;max-width:530px;width:100%;border-radius:15px;padding:30px;position:relative}.close{position:absolute;right:17px;top:13px;border:0;background:none;font-size:28px;color:#728078}.modal-card h2{font:600 28px 'Playfair Display'}.modal-card p{line-height:1.65;color:#65736b}.modal-meta{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.modal-actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}.delete-btn{border:1px solid #e8d6d0;background:#fff;color:#a65740;padding:12px 16px;border-radius:8px}.contact{background:#f5f7f2;padding:14px;border-radius:8px;font-size:13px}
+@media(max-width:900px){.book-grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;padding-top:50px}.hero-art{margin-top:30px}.share-section{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.topbar nav{gap:14px}}
+@media(max-width:600px){.topbar{padding:0 4%;height:68px}.topbar nav{display:none}.hero{padding:48px 5%}.hero-art{height:250px}.book{width:90px}.book1{left:18%}.book2{left:39%}.book3{left:59%}.stats{gap:5%;padding:20px 3%}.stats strong{font-size:23px}.stats span{font-size:10px}.section,.share-section,.how{padding:48px 5%}.section-heading{align-items:start;gap:10px;flex-direction:column}.section h2,.share-section h2{font-size:30px}.filters{flex-direction:column}.book-grid{gap:10px}.cover{height:140px}.card-info{padding:11px}.card-info h3{font-size:16px}.form-row{grid-template-columns:1fr}.steps{gap:12px}.book-form{padding:20px}footer{padding:26px 5%}}
+/* ===== MY BOOKS DRAWER ===== */
+.my-books-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(30,50,70,.35);
+  backdrop-filter:blur(3px);
+  z-index:50;
+  opacity:0;
+  visibility:hidden;
+  transition:.25s;
+}
+
+.my-books-overlay.open{
+  opacity:1;
+  visibility:visible;
+}
+
+.my-books-drawer{
+  position:absolute;
+  right:0;
+  top:0;
+  height:100%;
+  width:min(480px,100%);
+  background:#F7FBFF;
+  box-shadow:-10px 0 40px #203b5615;
+  transform:translateX(100%);
+  transition:transform .3s ease;
+  display:flex;
+  flex-direction:column;
+}
+
+.my-books-overlay.open .my-books-drawer{
+  transform:translateX(0);
+}
+
+.drawer-header{
+  padding:28px 25px 22px;
+  background:linear-gradient(135deg,#DCEEFF,#EFF7FF);
+  border-bottom:1px solid #DDE8F2;
+  position:relative;
+}
+
+.drawer-header .eyebrow{
+  color:#6C9BC5;
+  margin-bottom:8px;
+}
+
+.drawer-header h2{
+  font:600 29px 'Playfair Display',serif;
+  color:#263B50;
+  margin:0;
+}
+
+.drawer-header p{
+  color:#73869a;
+  font-size:13px;
+  margin:9px 0 0;
+}
+
+.drawer-close{
+  position:absolute;
+  right:20px;
+  top:20px;
+  width:36px;
+  height:36px;
+  border:1px solid #D5E5F4;
+  border-radius:50%;
+  background:white;
+  color:#3976AD;
+  font-size:23px;
+  cursor:pointer;
+}
+
+.drawer-content{
+  flex:1;
+  overflow-y:auto;
+  padding:20px;
+}
+
+.drawer-empty{
+  text-align:center;
+  padding:65px 20px;
+}
+
+.drawer-empty-icon{
+  width:76px;
+  height:76px;
+  margin:0 auto 18px;
+  display:grid;
+  place-items:center;
+  background:#E4F1FC;
+  border-radius:24px;
+  font-size:32px;
+}
+
+.drawer-empty h3{
+  font:600 22px 'Playfair Display',serif;
+  color:#3976AD;
+  margin:0 0 10px;
+}
+
+.drawer-empty p{
+  color:#8293a4;
+  font-size:13px;
+  line-height:1.7;
+}
+
+.drawer-book{
+  display:flex;
+  gap:14px;
+  padding:14px;
+  margin-bottom:12px;
+  background:white;
+  border:1px solid #E2EAF3;
+  border-radius:13px;
+  transition:.2s;
+}
+
+.drawer-book:hover{
+  border-color:#A9D0F5;
+  box-shadow:0 5px 18px #3976ad10;
+}
+
+.drawer-cover{
+  width:85px;
+  min-width:85px;
+  height:115px;
+  border-radius:8px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:9px;
+  color:white;
+  font:600 14px 'Playfair Display',serif;
+  overflow:hidden;
+}
+
+.drawer-book-info{
+  flex:1;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+}
+#bookModal{
+  z-index:60;
+}
+
+.drawer-book-info h3{
+  font:600 17px 'Playfair Display',serif;
+  color:#263B50;
+  margin:2px 0 5px;
+}
+
+.drawer-author{
+  font-size:12px;
+  color:#8493a2;
+}
+
+.drawer-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+  margin-top:10px;
+}
+
+.drawer-tag{
+  padding:5px 8px;
+  background:#EAF4FD;
+  border-radius:5px;
+  font-size:10px;
+  color:#3976AD;
+}
+
+.drawer-actions{
+  display:flex;
+  gap:8px;
+  margin-top:auto;
+  padding-top:12px;
+}
+
+.drawer-detail-btn{
+  flex:1;
+  background:#3976AD;
+  color:white;
+  border:0;
+  border-radius:7px;
+  padding:9px 10px;
+  font:600 11px 'DM Sans';
+}
+
+.drawer-remove-btn{
+  background:white;
+  border:1px solid #DDE8F2;
+  color:#7B8EA0;
+  border-radius:7px;
+  padding:8px 10px;
+  font:500 11px 'DM Sans';
+}
+
+.drawer-footer{
+  padding:16px 22px;
+  border-top:1px solid #DDE8F2;
+  background:white;
+  color:#8393a3;
+  font-size:12px;
+  text-align:center;
+}
+
+@media(max-width:600px){
+  .my-books-drawer{
+    width:100%;
+  }
+  .drawer-header{
+    padding:25px 20px;
+  }
+  .drawer-content{
+    padding:14px;
+  }
+}
+.book-meta{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  font-size:11px;
+  color:#8293a4;
+  margin-top:12px;
+}
+
+.book-meta span{
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+
+.book-status{
+  display:inline-flex;
+  align-items:center;
+  border-radius:20px;
+  padding:6px 9px;
+  font-size:10px;
+  font-weight:600;
+}
+
+.book-status.available{
+  color:#3976AD;
+  background:#EAF4FD;
+}
+
+.book-status.borrowed{
+  color:#A16C32;
+  background:#FFF3DE;
+}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -16,7 +282,7 @@
   <div class="hero-copy"><p class="eyebrow">CÙNG LAN TỎA VĂN HÓA ĐỌC</p><h1>Một cuốn sách.<br><em>Nhiều hành trình.</em></h1>
   <p>Chia sẻ những cuốn sách bạn đã đọc, tìm cuốn sách bạn đang muốn khám phá và kết nối với bạn bè trong trường.</p>
   <div class="hero-actions"><a class="btn btn-primary" href="#books">Khám phá sách <span>↗</span></a><a class="btn btn-light" href="#share">Đăng sách của bạn</a></div>
-  </div><div class="hero-art"><div class="sun"></div><div class="book book1"><span>THE<br>WORLD OF<br>STORIES</span></div><div class="book book2"><span>NHỮNG<br>TRANG<br>THƠ</span></div><div class="book book3"><span>HÀNH TRÌNH<br>TRI THỨC</span></div><div class="plant">✦</div></div>
+  </div><div class="hero-art"><img style="width: 100%;" src="https://victoryschool.edu.vn/wp-content/uploads/2023/11/abuots-1.png" alt=""><div class="plant">✦</div></div>
 </section>
 <section class="stats">
  <div><strong id="totalBooks">0</strong><span>Cuốn sách đang chia sẻ</span></div><div><strong id="totalUsers">0</strong><span>Người chia sẻ</span></div><div><strong id="totalCategories">0</strong><span>Chủ đề sách</span></div>
@@ -36,11 +302,384 @@
  <label>Mô tả / cảm nhận<textarea name="description" rows="3" placeholder="Giới thiệu ngắn về cuốn sách..."></textarea></label>
  <label>Tên người đăng<input required name="owner" placeholder="Tên của bạn"></label>
  <label>Liên hệ (tuỳ chọn)<input name="contact" placeholder="Lớp / cách liên hệ trong trường"></label>
- <button class="btn btn-primary full" type="submit">Đăng sách lên SHARE BOOK ↗</button><p class="form-hint">Bản demo lưu dữ liệu trên thiết bị/trình duyệt này.</p>
+ <button class="btn btn-primary full" type="submit">Đăng sách lên SHARE BOOK ↗</button><p class="form-hint">Đang kết nối thư viện dùng chung…</p>
 </form></section>
 <section class="how"><p class="eyebrow">SHARE BOOK HOẠT ĐỘNG NHƯ THẾ NÀO?</p><div class="steps"><div><b>01</b><h3>Đăng sách</h3><p>Giới thiệu sách bạn đã đọc và muốn chia sẻ.</p></div><div><b>02</b><h3>Tìm kiếm</h3><p>Khám phá sách theo tên hoặc chủ đề.</p></div><div><b>03</b><h3>Kết nối</h3><p>Liên hệ người đăng để trao đổi, mượn hoặc nhận sách.</p></div><div><b>04</b><h3>Đọc & chia sẻ</h3><p>Đọc sách, ghi lại cảm nhận và tiếp tục lan tỏa.</p></div></div></section>
 </main>
 <footer><div class="brand footer-brand"><span class="brand-mark">S</span><span>SHARE BOOK<small>Đọc · Chia sẻ · Kết nối</small></span></div><p>Ý tưởng nghiên cứu của học sinh Nhóm Science power THCS · Vicsers Explore Science 2026–2027</p></footer>
+<!-- MY BOOKS DRAWER -->
+<div class="my-books-overlay" id="myBooksOverlay">
+  <aside class="my-books-drawer">
+
+    <div class="drawer-header">
+      <p class="eyebrow">YOUR READING COLLECTION</p>
+      <h2>Sách tôi quan tâm</h2>
+      <p>Những cuốn sách bạn muốn khám phá và kết nối.</p>
+      <button class="drawer-close" id="closeMyBooks">×</button>
+    </div>
+
+    <div class="drawer-content" id="myBooksContent"></div>
+
+    <div class="drawer-footer">
+      SHARE BOOK · Đọc · Chia sẻ · Kết nối
+    </div>
+
+  </aside>
+</div>
 <div class="modal hidden" id="bookModal"><div class="modal-card"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
-<script src="script.js"></script>
+<!-- <script src="script.js"></script> -->
+<script>// SHARE BOOK - Supabase shared database integration
+const SUPABASE_URL = "https://xvhqgrhnroncarfcszmn.supabase.co";
+const SUPABASE_KEY = "sb_publishable_JpkV49xrF76TH96NBY3O3g_oUJCkI79";
+const TABLE = "share_books";
+let books = [];
+// Danh sách sách quan tâm được lưu trên trình duyệt
+let myIds = new Set(
+  JSON.parse(localStorage.getItem("shareBookMyIds") || "[]").map(String)
+);
+
+function saveMyBooks(){
+  localStorage.setItem(
+    "shareBookMyIds",
+    JSON.stringify([...myIds])
+  );
+}
+function renderMyBooks(){
+  const content = $("#myBooksContent");
+
+  const myBooks = books.filter(b => myIds.has(String(b.id)));
+
+  if(!myBooks.length){
+    content.innerHTML = `
+      <div class="drawer-empty">
+        <div class="drawer-empty-icon">📚</div>
+        <h3>Chưa có sách nào</h3>
+        <p>
+          Hãy khám phá tủ sách và bấm
+          <strong>"Tôi quan tâm"</strong> ở những cuốn sách
+          bạn muốn đọc nhé!
+        </p>
+        <button class="btn btn-primary"
+          onclick="closeMyBooks();location.hash='#books'">
+          Khám phá tủ sách ↗
+        </button>
+      </div>
+    `;
+    return;
+  }
+
+  content.innerHTML = myBooks.map(b => `
+    <article class="drawer-book">
+
+      <div class="drawer-cover"
+           style="background:${safeColor(b.color)}">
+        ${escapeHtml(b.title)}
+      </div>
+
+      <div class="drawer-book-info">
+
+        <h3>${escapeHtml(b.title)}</h3>
+
+        <div class="drawer-author">
+          ${escapeHtml(b.author)}
+        </div>
+
+        
+        <div class="drawer-tags">
+  <span class="drawer-tag">
+    ${escapeHtml(b.category)}
+  </span>
+
+  <span class="drawer-tag">
+    ${escapeHtml(b.status)}
+  </span>
+
+  <span class="drawer-tag"
+        style="${b.is_borrowed
+          ? 'background:#FFF3DE;color:#A16C32'
+          : 'background:#EAF4FD;color:#3976AD'}">
+    ${b.is_borrowed ? "Đang được mượn" : "Sẵn sàng"}
+  </span>
+</div>
+
+<div class="book-meta">
+  <span>♡ ${Number(b.interest_count || 0)} lượt quan tâm</span>
+  <span>📅 Đăng ${formatDate(b.created_at)}</span>
+</div>
+
+        <div class="drawer-actions">
+
+          <button class="drawer-detail-btn"
+            onclick="openMyBookDetail('${String(b.id).replace(/'/g,"\\'")}')">
+            Xem chi tiết
+          </button>
+
+          <button class="drawer-remove-btn"
+            onclick="removeMyBook('${String(b.id).replace(/'/g,"\\'")}')">
+            Bỏ quan tâm
+          </button>
+
+        </div>
+
+      </div>
+
+    </article>
+  `).join("");
+}
+
+function openMyBooks(){
+  renderMyBooks();
+  $("#myBooksOverlay").classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+
+function closeMyBooks(){
+  $("#myBooksOverlay").classList.remove("open");
+  document.body.style.overflow = "";
+}
+
+function formatDate(date){
+  if(!date) return "Không rõ thời gian";
+
+  const d = new Date(date);
+
+  if(isNaN(d.getTime())) return "Không rõ thời gian";
+
+  return d.toLocaleString("vi-VN", {
+    day:"2-digit",
+    month:"2-digit",
+    year:"numeric",
+    hour:"2-digit",
+    minute:"2-digit"
+  });
+}
+
+window.removeMyBook = id => {
+  myIds.delete(String(id));
+  saveMyBooks();
+  render();
+  renderMyBooks();
+};
+
+window.openMyBookDetail = id => {
+  closeMyBooks();
+  showDetails(id);
+};
+let loading = false;
+const $ = s => document.querySelector(s);
+const grid = $("#bookGrid");
+
+async function supabaseRequest(path, options = {}) {
+  const headers = {
+    apikey: SUPABASE_KEY,
+    "Content-Type": "application/json",
+    ...(options.headers || {})
+  };
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, { ...options, headers });
+  const text = await res.text();
+  if (!res.ok) {
+    let details = text;
+    try { details = JSON.stringify(JSON.parse(text)); } catch {}
+    throw new Error(`Supabase ${res.status}: ${details}`);
+  }
+  return text ? JSON.parse(text) : null;
+}
+
+async function loadBooks() {
+  loading = true;
+  setStatus("Đang tải tủ sách dùng chung…", false);
+  try {
+    books = await supabaseRequest(`${TABLE}?select=*&order=created_at.desc`, { method: "GET" });
+    loading = false;
+    render();
+    renderMyBooks();
+    setStatus(books.length ? `Đã kết nối · ${books.length} bài đăng trên thư viện chung` : "Đã kết nối Supabase · Tủ sách đang trống, hãy đăng sách đầu tiên!", false);
+  } catch (err) {
+    loading = false;
+    books = [];
+    render();
+    renderMyBooks();
+    setStatus(`Không tải được dữ liệu: ${err.message}`, true);
+    console.error("Supabase load error", err);
+  }
+}
+function setStatus(message, isError) {
+  const hint = document.querySelector(".form-hint");
+  if (hint) {
+    hint.textContent = message;
+    hint.classList.toggle("error", !!isError);
+  }
+}
+function render() {
+  const search = $("#searchInput").value.toLowerCase().trim();
+  const cat = $("#categoryFilter").value;
+  const status = $("#statusFilter").value;
+  let filtered = books.filter(b => (`${b.title||""} ${b.author||""} ${b.description||""}`).toLowerCase().includes(search) && (!cat || b.category === cat) && (!status || b.status === status));
+  grid.innerHTML = filtered.map(b => `<article class="book-card"><div class="cover" style="background:${safeColor(b.color)}"><div><div class="cover-title">${escapeHtml(b.title)}</div><div class="cover-sub">${escapeHtml(b.author)}</div></div></div><div class="card-info"><h3>${escapeHtml(b.title)}</h3><div class="author">${escapeHtml(b.author)}</div><div class="tag-row">
+  <span class="tag">${escapeHtml(b.category)}</span>
+  <span class="tag">${escapeHtml(b.status)}</span>
+  <span class="tag">
+    ${b.is_borrowed ? "🔒 Đang được mượn" : "✓ Sẵn sàng"}
+  </span>
+</div>
+
+<div class="book-meta">
+  <span>♡ ${Number(b.interest_count || 0)} quan tâm</span>
+  <span>📅 ${formatDate(b.created_at)}</span>
+</div><div class="card-bottom"><span class="owner">Đăng bởi ${escapeHtml(b.owner)}</span><button class="details-btn" onclick="showDetails('${String(b.id).replace(/'/g,"\\'")}')">Chi tiết ↗</button></div></div></article>`).join("");
+  $("#emptyState").classList.toggle("hidden", filtered.length > 0);
+  const categories = [...new Set(books.map(b => b.category).filter(Boolean))];
+  $("#totalBooks").textContent = books.length;
+  $("#totalUsers").textContent = new Set(books.map(b => b.owner).filter(Boolean)).size;
+  $("#totalCategories").textContent = categories.length;
+  $("#myCount").textContent = myIds.size;
+  $("#categoryFilter").innerHTML = '<option value="">Tất cả chủ đề</option>' + categories.map(c => `<option ${c === cat ? "selected" : ""}>${escapeHtml(c)}</option>`).join("");
+  $("#categoryChips").innerHTML = ["Tất cả", ...categories].map(c => `<button class="chip ${(!cat && c === "Tất cả") || cat === c ? "active" : ""}" data-cat="${escapeHtml(c === "Tất cả" ? "" : c)}">${escapeHtml(c)}</button>`).join("");
+  $("#categoryChips").querySelectorAll("button").forEach(btn => btn.onclick = () => { $("#categoryFilter").value = btn.dataset.cat; render(); });
+}
+function safeColor(color) {
+  return /^#[0-9a-fA-F]{6}$/.test(color || "") ? color : "#52725f";
+}
+function escapeHtml(s = "") { return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+window.showDetails = id => {
+  const b = books.find(x => String(x.id) === String(id));
+  if (!b) return;
+  $("#modalContent").innerHTML = `<p class="eyebrow">THÔNG TIN CUỐN SÁCH</p><h2>${escapeHtml(b.title)}</h2><p><strong>Tác giả:</strong> ${escapeHtml(b.author)}</p><div class="modal-meta">
+  <span class="tag">${escapeHtml(b.category)}</span>
+  <span class="tag">${escapeHtml(b.status)}</span>
+  <span class="tag">
+    ${b.is_borrowed ? "Đang được mượn" : "Sẵn sàng chia sẻ"}
+  </span>
+</div>
+
+<div class="book-meta">
+  <span>♡ ${Number(b.interest_count || 0)} lượt quan tâm</span>
+  <span>📅 Đăng lúc ${formatDate(b.created_at)}</span>
+</div><p>${escapeHtml(b.description || "Chưa có mô tả.")}</p><div class="contact"><strong>Người chia sẻ:</strong> ${escapeHtml(b.owner)}<br><strong>Liên hệ:</strong> ${escapeHtml(b.contact || "Chưa cung cấp")}</div><div class="modal-actions"><button class="btn btn-primary"
+  ${myIds.has(String(id)) ? "disabled" : ""}
+  style="${myIds.has(String(id)) ? "opacity:.7" : ""}"
+  onclick="markInterested('${String(id).replace(/'/g,"\\'")}')">
+  ${myIds.has(String(id)) ? "✓ Đã quan tâm" : "♡ Tôi quan tâm"}
+</button></div>`;
+  $("#bookModal").classList.remove("hidden");
+};
+window.markInterested = async id => {
+  id = String(id);
+
+  // Tránh cùng trình duyệt bấm nhiều lần cho cùng một sách
+  if(myIds.has(id)){
+    alert("Bạn đã quan tâm cuốn sách này rồi!");
+    return;
+  }
+
+  const btn = $("#modalContent").querySelector(".modal-actions button");
+
+  if(btn){
+    btn.disabled = true;
+    btn.textContent = "Đang cập nhật...";
+  }
+
+  try {
+    await supabaseRequest("rpc/increment_book_interest", {
+      method: "POST",
+      body: JSON.stringify({ book_id: id })
+    });
+
+    myIds.add(id);
+    saveMyBooks();
+
+    // Cập nhật số lượt ngay trên giao diện
+    const book = books.find(b => String(b.id) === id);
+
+    if(book){
+      book.interest_count = Number(book.interest_count || 0) + 1;
+    }
+
+    render();
+    renderMyBooks();
+
+    if(btn){
+      btn.textContent = "✓ Đã quan tâm";
+      btn.disabled = true;
+    }
+
+  } catch(err) {
+    console.error("Interest error:", err);
+
+    if(btn){
+      btn.disabled = false;
+      btn.textContent = "Tôi quan tâm";
+    }
+
+    alert("Chưa lưu được lượt quan tâm. Vui lòng thử lại!");
+  }
+};
+$("#bookForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const form = e.target;
+  const submitBtn = form.querySelector("button[type='submit']");
+  const f = new FormData(form);
+  
+  const payload = {
+  title: String(f.get("title") || "").trim(),
+  author: String(f.get("author") || "").trim(),
+  category: f.get("category"),
+  status: f.get("status"),
+  description: String(f.get("description") || "").trim(),
+  owner: String(f.get("owner") || "").trim(),
+  contact: String(f.get("contact") || "").trim(),
+
+  is_borrowed: f.get("is_borrowed") === "true",
+  interest_count: 0,
+
+  color: ["#78AEE3", "#3976AD", "#A9D0F5", "#6C9BC5"]
+    [Math.floor(Math.random() * 4)]
+};
+  submitBtn.disabled = true;
+  submitBtn.textContent = "Đang đăng sách…";
+  setStatus("Đang gửi bài đăng lên thư viện chung…", false);
+  try {
+    const created = await supabaseRequest(TABLE, { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify(payload) });
+    books.unshift(created[0]);
+    render();
+    form.reset();
+    setStatus("Đăng sách thành công! Bài đăng đã được lưu trên thư viện chung.", false);
+    alert("Đăng sách thành công! Mọi người truy cập SHARE BOOK đều có thể nhìn thấy bài đăng.");
+    location.hash = "#books";
+  } catch (err) {
+    setStatus(`Đăng sách thất bại: ${err.message}`, true);
+    alert(`Đăng sách chưa thành công.\n${err.message}`);
+    console.error("Supabase insert error", err);
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.innerHTML = "Đăng sách lên SHARE BOOK ↗";
+  }
+});
+$("#searchInput").addEventListener("input", render);
+$("#categoryFilter").addEventListener("change", render);
+$("#statusFilter").addEventListener("change", render);
+$("#closeModal").onclick = () => $("#bookModal").classList.add("hidden");
+$("#bookModal").onclick = e => { if (e.target.id === "bookModal") e.currentTarget.classList.add("hidden"); };
+// Mở tab sách quan tâm
+$("#myBooksBtn").onclick = openMyBooks;
+
+// Đóng tab bằng nút X
+$("#closeMyBooks").onclick = closeMyBooks;
+
+// Click vào vùng nền ngoài panel để đóng
+$("#myBooksOverlay").onclick = e => {
+  if(e.target === $("#myBooksOverlay")){
+    closeMyBooks();
+  }
+};
+
+// Đóng bằng phím Escape
+document.addEventListener("keydown", e => {
+  if(e.key === "Escape"){
+    closeMyBooks();
+    $("#bookModal").classList.add("hidden");
+  }
+});
+loadBooks();
+</script>
 </body></html>
